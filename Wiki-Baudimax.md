@@ -6,7 +6,7 @@ c'est simple décompressez le et si besoin modifier le fichier config.js a vos b
 
 **Debug :**
 
-le projet ne marche pas ?
+**le projet ne marche pas ?**
 
 nous allons procédez a quelque vérification :
 
