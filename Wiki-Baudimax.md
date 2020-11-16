@@ -1,6 +1,6 @@
 **Bienvenue sur le wiki du projet Baudimax !**
 
-**Comment utilisez mon projet ?**
+**Comment utiliser mon projet ?**
 
 c'est simple décompressez le et si besoin modifier le fichier config.js a vos besoin, puis double cliquez sur index.html et voila le projet et prés a être utiliser vous pouvez aussi l'utilisez en ici https://baudimax.slygame.fr merci d'avance pour l'utilisation de mon projet.
 
