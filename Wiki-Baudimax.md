@@ -10,12 +10,14 @@ c'est simple décompressez le et si besoin modifier le fichier config.js a vos b
 
 nous allons procédez a quelque vérification :
 
-est ce que vous avez bien mis la bonne ip dans le fichier config.js comme si contre.
+- vérifier que votre appareil et connecté sur le même réseaux. si oui passez a la ligne suivante
+
+- est ce que vous avez bien mis la bonne ip dans le fichier config.js comme si contre.
 ![aide-ip](https://download.slygame.fr/aide-ip.png)
 
-si oui cela peut venir du script vérifier qu'il y a bien tout les (;) a la fin de chaque var et let.
+- si oui cela peut venir du script vérifier qu'il y a bien tout les (;) a la fin de chaque var et let.
 vérifier aussi que vous avez pas mis de caractère spéciale comme (',",^, etc).
-si tout est bon contacter moi ici : contact.dev@slygame.fr
+- si tout est bon contacter moi ici : contact.dev@slygame.fr
 
 merci de ne pas modifier les ligne contenue dans le fichier index.html et style.css et les ligne 19,20,21 du fichier config.js.
 
